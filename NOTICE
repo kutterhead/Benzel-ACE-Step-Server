@@ -1,0 +1,20 @@
+ACE-Step Server for Windows
+Copyright 2026 Benzel Label
+Contact: info@benzellabel.com
+
+Benzel Label licenses its original server code, build scripts and modifications
+under the Apache License, Version 2.0. See LICENSE. The software is provided
+without warranties or conditions of any kind, as stated in that license.
+
+This distribution incorporates ACE-Step by the ACE-Step contributors
+(https://github.com/ace-step/ACE-Step), under Apache-2.0.
+Benzel Label modified the following upstream files for local inference:
+  acestep/pipeline_ace_step.py
+  acestep/music_dcae/music_dcae_pipeline.py
+  acestep/music_dcae/music_vocoder.py
+Original copyright and attribution notices remain applicable.
+The default model ACE-Step/ACE-Step-v1-3.5B is downloaded separately.
+https://huggingface.co/ACE-Step/ACE-Step-v1-3.5B (Apache-2.0)
+
+Third-party components retain their own licenses. See ThirdPartyLicenses.
+This is an independent distribution by Benzel Label.
