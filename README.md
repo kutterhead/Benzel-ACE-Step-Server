@@ -1,2 +1,22 @@
 # Benzel-ACE-Step-Server
-Standalone AI music generation server for Windows, powered by ACE-Step and designed for integration with BenzelDAW.
+ACE-Step Server for Windows
+Benzel Label's standalone HTTP server runs ACE-Step locally for music generation.
+The Windows build includes Python and PyTorch. Use an NVIDIA GPU with a
+compatible driver for CUDA acceleration.
+Download every archive volume into the same folder and extract the first
+volume (.7z.001) using 7-Zip. Keep the executable and _internal together.
+Start acestep-server.exe from a writable folder. The first run needs
+internet access and disk space for the model.
+Open http://localhost:8000/ and check http://localhost:8000/health.
+Wait for model_loaded to become true before generating audio.
+In BenzelDAW, use http://localhost:8000 as the ACE-Step server address.
+Stop the server with Ctrl+C in its console.
+The server listens on all network interfaces. Use a trusted network and restrict
+incoming connections with your firewall. Keep the API off the public internet.
+Licensing
+Copyright 2026 Benzel Label. Original server contributions are distributed under
+Apache 2.0. See NOTICE for changes to
+ACE-Step. The Windows package includes
+separately licensed components documented in ThirdPartyLicenses/INDEX.tsv
+and ThirdPartyLicenses/RUNTIMES.txt. Their respective terms apply.
+Contact: info@benzellabel.com
