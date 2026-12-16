@@ -1,3 +1,14 @@
+## Integration with BenzelDAW
+
+ACE-Step Server integrates with **BenzelDAW**, a free digital audio workstation for Windows developed by Benzel Label Studios.
+
+Generate AI-powered music directly from your DAW and incorporate the results into your projects alongside MIDI instruments, audio recordings, and effects.
+
+- [Discover BenzelDAW](https://github.com/kutterhead/BenzelDAW)
+- [Download BenzelDAW 2.0 Basic](https://github.com/kutterhead/BenzelDAW/releases/tag/v2.0)
+- [Explore BenzBrain AI Extension](https://github.com/kutterhead/BenzelDAW/releases/tag/benzbrain-v1.0)
+
+
 # Benzel-ACE-Step-Server
 ACE-Step Server for Windows
 Benzel Label's standalone HTTP server runs ACE-Step locally for music generation.
