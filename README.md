@@ -4,6 +4,7 @@ ACE-Step Server integrates with **BenzelDAW**, a free digital audio workstation 
 
 To use with the DAW open acestep-server.exe copy your local url something like http://192.168.1.128/4002 (it depends of your net), them copy the url in the Settings->Files acestep server url field. The server have to be in a computer on the same net but don´t need to be in the same computer. Used in a different computer allows to save VRAM memory.
 
+Ace step can generate music and voice from text prompts or from text and audio.
 Generate AI-powered music directly from your DAW and incorporate the results into your projects alongside MIDI instruments, audio recordings, and effects.
 
 - [Discover BenzelDAW](https://github.com/kutterhead/BenzelDAW)
